@@ -1,0 +1,10 @@
+<resources>
+<string name="app_name">Drive Home</string>
+<string name="song_info">Drive Home song info</string>
+<style name="Drive" parent="@android:style/Theme.Material.NoActionBar">
+<item name="android:windowBackground">@android:color/black</item>
+<item name="android:windowFullscreen">true</item>
+<item name="android:windowAnimationStyle">@null</item>
+<item name="android:colorAccent">#FF5CC8FF</item>
+</style>
+</resources>
